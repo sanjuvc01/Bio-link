@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sanju VC (@sanjuvc) | Movies. Motorsport. Technology. Life.</title>
+  <meta name="description" content="Sanju VC's personal space: movies, Formula 1, technology, and every place to find me online.">
+  <meta name="theme-color" content="#070708">
+
+  <!-- Open Graph / sharing. After publishing, change og:image to the full URL,
+       e.g. https://YOUR-USERNAME.github.io/sanju-personal-site/assets/profile.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sanju VC (@sanjuvc)">
+  <meta property="og:description" content="Movies. Motorsport. Technology. Life.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bars" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip" href="#links">Skip to links</a>
+
+  <header class="hero" id="top">
+    <div class="beam" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__media">
+        <img id="avatar" class="avatar" width="320" height="400" alt="">
+      </div>
+      <div class="hero__text">
+        <p class="handle" id="handle"></p>
+        <h1 class="name" id="name"></h1>
+        <p class="tagline" id="tagline"></p>
+        <p class="intro" id="intro"></p>
+      </div>
+    </div>
+    <a class="scroll" href="#into" aria-label="Scroll down"><span></span></a>
+  </header>
+
+  <main>
+    <section class="section reveal" id="into" aria-labelledby="into-title">
+      <h2 class="section__title" id="into-title"></h2>
+      <div class="interests" id="interests"></div>
+    </section>
+
+    <section class="section reveal" id="links" aria-labelledby="links-title">
+      <h2 class="section__title" id="links-title">Find me</h2>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section class="section section--quote reveal" aria-label="Personal note">
+      <p class="quote" id="quote"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="footer__name" id="footer-name"></p>
+      <p class="footer__small"><span id="footer-handle"></span> &copy; <span id="year"></span></p>
+    </div>
+    <a class="totop" href="#top">Back to top</a>
+  </footer>
+
+  <noscript><p class="noscript">This page needs JavaScript to show its links.</p></noscript>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
