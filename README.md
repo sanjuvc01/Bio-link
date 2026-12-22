@@ -1,51 +1,41 @@
-# Sanju VC: personal link-in-bio site
+# Sanju VC — Cinematic Personal Archive (v3)
 
-Plain HTML, CSS and JavaScript. No frameworks, no build step, no backend. Works on GitHub Pages.
+A responsive, static personal website built with HTML, CSS and vanilla JavaScript.
 
-```
-sanju-personal-site/
-├── index.html    page structure and SEO tags
-├── styles.css    all styling
-├── script.js     builds the page from config.js
-├── config.js     YOUR name, links, interests, colour (edit this one)
-└── assets/
-    ├── profile.jpg   your photo
-    └── favicon.png   browser tab icon
-```
+## Run locally
 
-## Replace your profile image
-1. Pick a square or portrait (4:5) photo, under about 300 KB.
-2. Name it `profile.jpg` and put it in `assets/`, replacing the current one.
-3. Using a different name or format? Change `profileImage` in `config.js`.
+1. Extract the ZIP.
+2. Open `index.html` in a modern browser, or run a local server from this folder:
+   - Python: `python -m http.server 8000`
+   - Then visit `http://localhost:8000`.
 
-## Update social links
-Open `config.js` and edit the `links` block. Each value is a full URL. Email uses `mailto:`.
-- Set a link to `""` and its card disappears automatically.
-- To change the order, labels or handles, edit the `cards` list in the same file.
-- To add a new platform, add its URL under `links`, then add a matching entry in `cards` (pick an existing icon name).
+## Deploy to Vercel
 
-## Change text and colours
-- Name, username, tagline, intro, interests and the closing line are all in `config.js`.
-- Accent colour: change `accent` in `config.js`. Other colours are at the top of `styles.css`.
+Upload the contents of this folder to the existing `Bio-link` GitHub repository (keep `index.html`, `styles.css`, `script.js` and `assets/` at the repository root). Vercel can deploy it as a static site with no build command and no output directory setting required.
 
-## Publish with GitHub Pages
-1. Create a new public repository on GitHub, e.g. `sanju-personal-site`.
-2. Upload everything in this folder (keep `assets/` as a folder), or use git:
-   ```
-   git init
-   git add .
-   git commit -m "Launch site"
-   git branch -M main
-   git remote add origin https://github.com/sanjuvc01/sanju-personal-site.git
-   git push -u origin main
-   ```
-3. In the repo go to **Settings → Pages**. Under **Build and deployment**, set Source to **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
-4. After a minute your site is live at `https://sanjuvc01.github.io/sanju-personal-site/`.
-5. For a nicer address, name the repo `sanjuvc01.github.io` and it will be served at `https://sanjuvc01.github.io/`.
+## Included
 
-## After publishing
-In `index.html`, change the `og:image` line to the full URL of your photo (for example `https://sanjuvc01.github.io/sanju-personal-site/assets/profile.jpg`) so link previews show it.
+- Full-screen portrait hero with black-and-white to colour entrance transition.
+- Mobile navigation and phone-first responsive layouts.
+- About section with the Batman call-sign reference.
+- Six typographic cinema / television cards.
+- Formula 1 feature image of Max Verstappen at the 2026 Chinese Grand Prix Sprint Qualifying.
+- Direct Spotify track embeds for the five requested songs.
+- SVG-style platform marks and existing social URLs.
+- Scroll reveals and reduced-motion support.
 
 ## Notes
-- Fonts load from Google Fonts. If they're blocked, the page falls back to system fonts.
-- Animations switch off automatically for people who prefer reduced motion.
+
+- Spotify embeds are playable inside the page; playback is controlled by Spotify and may require account access.
+- The Max Verstappen photograph is by Liauzh, licensed CC BY 4.0. Attribution and source link are included beside the image in the F1 section.
+- Film/series tiles are original typographic designs, not official poster reproductions. Each links to its IMDb title page.
+- External fonts and the Max Verstappen photograph require an internet connection. The profile photo and favicon are bundled locally.
+
+
+V3.2 changes: restored the V1 mouse-following spotlight effect on film/social cards (no replacement dot/ring cursor); updated Max Verstappen image to a 2026 Chinese GP photo under CC BY 4.0; added fixed-width Spotify wrappers using Spotify's 280px minimum embed width guidance for iPhone layouts.
+
+
+V3.3 changes: portrait remains black-and-white until the desktop pointer enters the image, then returns to black-and-white on pointer leave. Spotify embeds use full-width 352px players on mobile, including iPhone 16 viewport sizes.
+
+### V3.4 music spacing update
+Spotify embeds are back to Spotify's compact 152px audio-player height. Removed the oversized 352px iframe height that caused large blank gaps between tracks, and tightened spacing on mobile.

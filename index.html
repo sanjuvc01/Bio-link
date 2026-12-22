@@ -1,73 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Sanju VC (@sanjuvc) | Movies. Motorsport. Technology. Life.</title>
-  <meta name="description" content="Sanju VC's personal space: movies, Formula 1, technology, and every place to find me online.">
-  <meta name="theme-color" content="#070708">
-
-  <!-- Open Graph / sharing. After publishing, change og:image to the full URL,
-       e.g. https://YOUR-USERNAME.github.io/sanju-personal-site/assets/profile.jpg -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sanju VC (@sanjuvc)">
-  <meta property="og:description" content="Movies. Motorsport. Technology. Life.">
-  <meta property="og:image" content="assets/profile.jpg">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Sanju VC — a personal archive of cinema, Formula 1, music and curiosity.">
+  <meta property="og:title" content="Sanju VC — Personal Archive">
+  <meta property="og:description" content="Cinema. Motorsport. Sound. Curiosity.">
+  <title>Sanju VC — Personal Archive</title>
+  <link rel="icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bars" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
-  <a class="skip" href="#links">Skip to links</a>
-
-  <header class="hero" id="top">
-    <div class="beam" aria-hidden="true"></div>
-    <div class="hero__inner">
-      <div class="hero__media">
-        <img id="avatar" class="avatar" width="320" height="400" alt="">
-      </div>
-      <div class="hero__text">
-        <p class="handle" id="handle"></p>
-        <h1 class="name" id="name"></h1>
-        <p class="tagline" id="tagline"></p>
-        <p class="intro" id="intro"></p>
-      </div>
-    </div>
-    <a class="scroll" href="#into" aria-label="Scroll down"><span></span></a>
+  <header class="topbar">
+    <a class="logo" href="#home" aria-label="Sanju VC home">S<span>.</span>VC</a>
+    <button class="menu-btn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">ABOUT</a><a href="#films">FRAMES</a><a href="#racing">FORMULA 1</a><a href="#sound">SOUND</a><a href="#social">ELSEWHERE</a>
+    </nav>
+    <span class="top-note">PERSONAL ARCHIVE&nbsp; / &nbsp;001</span>
   </header>
 
-  <main>
-    <section class="section reveal" id="into" aria-labelledby="into-title">
-      <h2 class="section__title" id="into-title"></h2>
-      <div class="interests" id="interests"></div>
+  <main id="home">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-image"><img src="assets/profile.jpg" alt="Portrait of Sanju VC"><div class="image-shade"></div></div>
+      <div class="hero-grain"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="red-dot"></span> PERSONAL ARCHIVE / EST. SANJU VC</p>
+        <p class="hero-pretitle">A LITTLE BIT OF EVERYTHING.</p>
+        <h1 class="hero-title"><span>NOT JUST</span><span>PASSING</span><span class="italic-line"><em>THROUGH.</em></span></h1>
+        <p class="hero-desc">Films that stay after the credits. Race weekends that steal sleep. Songs that become memories. Curiosity that never clocks out.</p>
+        <div class="hero-links"><a class="primary-link" href="#about">ENTER THE ARCHIVE <b>↘</b></a><a class="quiet-link" href="#social">FIND ME ELSEWHERE ↗</a></div>
+      </div>
+      <span class="image-label">FIG. 001 / SANJU VC — THE HUMAN BEHIND THE ARCHIVE</span>
+      <div class="hero-footer"><span>SCROLL TO EXPLORE</span><span class="scroll-track"><i></i></span><span>INDIA / ONLINE</span></div>
+      <span class="hero-side">CINEMA · MOTORSPORT · SOUND · TECH</span>
     </section>
 
-    <section class="section reveal" id="links" aria-labelledby="links-title">
-      <h2 class="section__title" id="links-title">Find me</h2>
-      <ul class="cards" id="cards"></ul>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>STAY CURIOUS</span><b>✳</b><span>CHASE THE FEELING</span><b>✳</b><span>LIGHTS OUT</span><b>✳</b><span>ONE MORE FILM</span><b>✳</b><span>STAY CURIOUS</span><b>✳</b><span>CHASE THE FEELING</span><b>✳</b><span>LIGHTS OUT</span><b>✳</b></div></div>
+
+    <section class="section about" id="about">
+      <div class="section-meta"><span>01 / THE PERSON</span><span>CLASSIFIED: CURIOUS</span></div>
+      <div class="about-grid">
+        <div class="about-heading"><p class="eyebrow">A NOTE FROM THE OTHER SIDE</p><h2 class="headline">A LITTLE<br>BIT OF <em>GOTHAM.</em></h2><div class="bat-signal"><span class="bat-icon">✦</span><span>CALL SIGN</span><strong>BATMAN</strong><small>Not here to save the city. Just here to make the most of the night.</small></div></div>
+        <div class="about-copy">
+          <p class="about-lead">Hey, I'm Sanju. A curious mind with a soft spot for stories, speed, sound and the beautifully unexpected.</p>
+          <p>I like the kind of films that make you sit through the credits, the kind of racing that makes the last lap feel personal, and songs that somehow become part of a memory. Somewhere between Gotham after dark, a perfect movie ending and five red lights going out — that's probably where you'll find me.</p>
+          <p>By day, I'm an Electronics and Communication Engineering student, fascinated by the technology hiding behind everyday life. By night, I'm usually exploring something new, overthinking a scene, following a race weekend or opening one more browser tab.</p>
+          <p>This isn't a résumé. It's a living archive of what catches my attention. No fixed category. No final version. Just Sanju, figuring things out — one frame, one lap and one song at a time.</p>
+          <div class="about-stats"><div><b>01</b><span>CURIOUS MIND</span></div><div><b>∞</b><span>OPEN TABS</span></div><div><b>24/7</b><span>STORY MODE</span></div></div>
+        </div>
+      </div>
     </section>
 
-    <section class="section section--quote reveal" aria-label="Personal note">
-      <p class="quote" id="quote"></p>
+    <section class="section films" id="films">
+      <div class="section-meta"><span>02 / THE FRAME</span><span>FILM & TELEVISION ARCHIVE</span></div>
+      <div class="section-title-row"><h2 class="headline">A LIFE IN<br><em>FRAMES.</em></h2><p class="section-intro">Some stories entertain you. Some rearrange something inside you. These are the worlds I keep coming back to.</p></div>
+      <p class="shelf-label">THE MOVIES <span>— FEATURE FILMS</span></p>
+      <div class="movie-grid movie-grid-three">
+        <a class="movie-card fightclub" href="https://www.imdb.com/title/tt0137523/" target="_blank" rel="noopener"><span class="movie-no">01 / FILM</span><span class="poster-art poster-fight"><i>YOU ARE</i><b>NOT<br>YOUR<br>F**KING<br>KHAKIS.</b><small>FIGHT CLUB</small></span><span class="movie-caption">THE FIRST RULE IS...</span></a>
+        <a class="movie-card darkknight" href="https://www.imdb.com/title/tt0468569/" target="_blank" rel="noopener"><span class="movie-no">02 / FILM</span><span class="poster-art poster-bat"><i>WHY SO</i><b>SERIOUS?</b><small>THE DARK KNIGHT</small></span><span class="movie-caption">A HERO CAN BE ANYONE.</span></a>
+        <a class="movie-card whiplash" href="https://www.imdb.com/title/tt2582802/" target="_blank" rel="noopener"><span class="movie-no">03 / FILM</span><span class="poster-art poster-whip"><i>WERE YOU RUSHING</i><b>OR<br>DRAGGING?</b><small>WHIPLASH</small></span><span class="movie-caption">NOT QUITE MY TEMPO.</span></a>
+      </div>
+      <p class="shelf-label series-label">THE SERIES <span>— LONG-FORM OBSESSIONS</span></p>
+      <div class="movie-grid series-grid">
+        <a class="movie-card bettercall" href="https://www.imdb.com/title/tt3032476/" target="_blank" rel="noopener"><span class="movie-no">04 / SERIES</span><span class="poster-art poster-saul"><i>LET JUSTICE</i><b>BE<br>DONE.</b><small>BETTER CALL SAUL</small></span><span class="movie-caption">S'ALL GOOD, MAN.</span></a>
+        <a class="movie-card breakingbad" href="https://www.imdb.com/title/tt0903747/" target="_blank" rel="noopener"><span class="movie-no">05 / SERIES</span><span class="poster-art poster-bb"><i>SAY MY NAME.</i><b>HEISEN<br>BERG.</b><small>BREAKING BAD</small></span><span class="movie-caption">I AM THE DANGER.</span></a>
+        <a class="movie-card mentalist" href="https://www.imdb.com/title/tt1196946/" target="_blank" rel="noopener"><span class="movie-no">06 / SERIES</span><span class="poster-art poster-mentalist"><i>READ BETWEEN</i><b>THE<br>LINES.</b><small>THE MENTALIST</small></span><span class="movie-caption">OBSERVE EVERYTHING.</span></a>
+      </div>
+      <div class="film-bottom"><span>THE STARTER SHELF / 006 TITLES</span><a href="https://letterboxd.com/sanjuvc/" target="_blank" rel="noopener">MY FILM DIARY ON LETTERBOXD ↗</a></div>
     </section>
+
+    <section class="racing" id="racing">
+      <img class="race-photo" src="https://upload.wikimedia.org/wikipedia/commons/8/85/2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Qualifying.jpg" alt="Max Verstappen driving the Red Bull RB22 at the 2026 Chinese Grand Prix Sprint Qualifying" loading="eager" decoding="async"><div class="race-overlay"></div>
+      <div class="race-content"><div class="section-meta"><span>03 / LIGHTS OUT</span><span>FORMULA / ONE</span></div><p class="eyebrow"><span class="red-dot"></span> MAX VERSTAPPEN / THE STANDARD</p><h2 class="race-heading">NO LIFT.<br>NO <em>FEAR.</em></h2><p class="race-copy">Late braking. Relentless pace. Ice-cold focus. The kind of driver who makes the impossible look routine. For me, Max Verstappen is what happens when instinct meets absolute commitment.</p><div class="max-stamp"><strong>MAX</strong><span>VERSTAPPEN</span><b>01</b></div><a class="primary-link" href="https://www.formula1.com/en/drivers/max-verstappen" target="_blank" rel="noopener">ENTER THE PADDOCK <b>↗</b></a><p class="photo-credit">PHOTO: LIAUZH / 2026 CHINESE GRAND PRIX · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Qualifying.jpg" target="_blank" rel="noopener">SOURCE & LICENCE ↗</a></p></div>
+      <span class="race-vertical">FORMULA ONE / FULL SEND</span>
+    </section>
+
+    <section class="section sound" id="sound">
+      <div class="section-meta"><span>04 / ON REPEAT</span><span>MUSIC & FAVOURITES</span></div>
+      <div class="section-title-row"><h2 class="headline">YOUR NEXT<br><em>FAVOURITE.</em></h2><p class="section-intro">Five tracks. Five different moods. Press play and let the soundtrack do its thing.</p></div>
+      <div class="track-list">
+        <article class="track"><div class="track-copy"><span class="track-index">01</span><div><h3>God's Plan</h3><p>DRAKE <span>· THE MAIN CHARACTER</span></p></div></div><div class="spotify-frame"><iframe title="Play God's Plan by Drake on Spotify" src="https://open.spotify.com/embed/track/6DCZcSspjsKoFjzjrWoCdn?utm_source=generator&theme=0" width="100%" height="152" style="width:100%;height:152px" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></article>
+        <article class="track"><div class="track-copy"><span class="track-index">02</span><div><h3>I Guess</h3><p>KR$NA <span>· THE LATE-NIGHT LOOP</span></p></div></div><div class="spotify-frame"><iframe title="Play I Guess by KR$NA on Spotify" src="https://open.spotify.com/embed/track/0OxG3hlJNNzXcSrNVXEu8f?utm_source=generator&theme=0" width="100%" height="152" style="width:100%;height:152px" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></article>
+        <article class="track"><div class="track-copy"><span class="track-index">03</span><div><h3>Without Me</h3><p>EMINEM <span>· NO SKIPS. JUST CHAOS.</span></p></div></div><div class="spotify-frame"><iframe title="Play Without Me by Eminem on Spotify" src="https://open.spotify.com/embed/track/7lQ8MOhq6IN2w8EYcFNSUk?utm_source=generator&theme=0" width="100%" height="152" style="width:100%;height:152px" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></article>
+        <article class="track"><div class="track-copy"><span class="track-index">04</span><div><h3>Creep</h3><p>RADIOHEAD <span>· THE OUTSIDER ANTHEM</span></p></div></div><div class="spotify-frame"><iframe title="Play Creep by Radiohead on Spotify" src="https://open.spotify.com/embed/track/70LcF31zb1H0PyJoS1Sx1r?utm_source=generator&theme=0" width="100%" height="152" style="width:100%;height:152px" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></article>
+        <article class="track"><div class="track-copy"><span class="track-index">05</span><div><h3>G.O.A.T.</h3><p>DILJIT DOSANJH <span>· BUILT DIFFERENT</span></p></div></div><div class="spotify-frame"><iframe title="Play G.O.A.T. by Diljit Dosanjh on Spotify" src="https://open.spotify.com/embed/track/46QbY78ha62aiu6gBgC7lS?utm_source=generator&theme=0" width="100%" height="152" style="width:100%;height:152px" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></article>
+      </div>
+      <p class="music-note">SPOTIFY EMBEDS · PLAYBACK IS CONTROLLED BY SPOTIFY. SOME TRACKS MAY REQUIRE A SPOTIFY ACCOUNT OR PREMIUM PLAN.</p>
+    </section>
+
+    <section class="section socials" id="social">
+      <div class="section-meta"><span>05 / THE OPEN TABS</span><span>FIND ME ELSEWHERE</span></div>
+      <div class="section-title-row"><h2 class="headline">SAME HUMAN.<br><em>DIFFERENT WINDOWS.</em></h2><p class="section-intro">A few places where I leave traces of what I'm watching, building, thinking and following.</p></div>
+      <div class="social-grid">
+        <a class="social-card lb" href="https://letterboxd.com/sanjuvc/" target="_blank" rel="noopener"><span class="social-icon letterboxd-icon" aria-hidden="true">▰</span><span class="social-label">FILM LOG</span><strong>LETTERBOXD</strong><span class="social-handle">sanjuvc ↗</span></a>
+        <a class="social-card insta" href="https://www.instagram.com/sanju_vc_?avpt=MTI5b2gwczBxc25nZg%3D%3D&utm_source=qr" target="_blank" rel="noopener"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="icon-fill"/></svg><span class="social-label">LIFE OUTSIDE THE FRAME</span><strong>INSTAGRAM</strong><span class="social-handle">@sanju_vc_ ↗</span></a>
+        <a class="social-card xcard" href="https://x.com/sanju_vc_" target="_blank" rel="noopener"><svg class="social-icon x-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4.8l11.2 18h-4.8L4 3Zm0 18 6.7-8.1m2.6-3.2L20 3"/></svg><span class="social-label">THOUGHTS & TAKES</span><strong> X / TWITTER</strong><span class="social-handle">@sanju_vc_ ↗</span></a>
+        <a class="social-card git" href="https://github.com/sanjuvc01" target="_blank" rel="noopener"><svg class="social-icon fill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.78 2.05 3.45 1.55.1-.72.4-1.21.72-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.61 5.25-5.1 5.52.4.35.76 1.03.76 2.08v3.02c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span class="social-label">THINGS I BUILD</span><strong>GITHUB</strong><span class="social-handle">sanjuvc01 ↗</span></a>
+        <a class="social-card linked" href="https://www.linkedin.com/in/sanjayvc" target="_blank" rel="noopener"><svg class="social-icon fill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.1 0H13v1.6h.05A4.1 4.1 0 0 1 16.7 8.7c3.9 0 4.6 2.5 4.6 5.7V21h-3.8v-5.8c0-1.4 0-3.3-2-3.3s-2.3 1.5-2.3 3.2V21H9.4V9Z"/></svg><span class="social-label">PROFESSIONAL SIDE</span><strong>LINKEDIN</strong><span class="social-handle">Sanjay VC ↗</span></a>
+        <a class="social-card mail" href="mailto:sanjuvc129@gmail.com"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg><span class="social-label">SAY HELLO</span><strong>EMAIL</strong><span class="social-handle">OPEN A CONVERSATION ↗</span></a>
+      </div>
+    </section>
+
+    <section class="outro"><p class="eyebrow"><span class="red-dot"></span> END OF THIS PAGE. NOT THE STORY.</p><h2>STAY A LITTLE.<br><em>STAY CURIOUS.</em></h2><a href="#home">BACK TO THE BEGINNING ↑</a></section>
   </main>
-
-  <footer class="footer">
-    <div>
-      <p class="footer__name" id="footer-name"></p>
-      <p class="footer__small"><span id="footer-handle"></span> &copy; <span id="year"></span></p>
-    </div>
-    <a class="totop" href="#top">Back to top</a>
-  </footer>
-
-  <noscript><p class="noscript">This page needs JavaScript to show its links.</p></noscript>
-  <script src="config.js"></script>
+  <footer><a class="logo" href="#home">S<span>.</span>VC</a><span>© <span id="year"></span> SANJU VC</span><span>MADE WITH CURIOSITY & A LITTLE CHAOS.</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
